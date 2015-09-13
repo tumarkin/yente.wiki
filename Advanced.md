@@ -8,21 +8,3 @@ Matching
 Output
 
 Multicore support
-
-Examples
-
-Best practices
-Examples
-Basic usage: yente FROM-FILE TO-FILE -o OUTPUT-FILE
-FAQ
-Why use Haskell?
-
-What's with the name?
-
-Where do those strange names in the examples come from?
-
-Are there any planned improvements?
-
-Performance
-Subgroup matching (allow for searching of names that belong to a shared group)
-Full unicode support
