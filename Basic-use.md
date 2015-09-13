@@ -12,4 +12,8 @@ In the default, *yente* will output the best match for each entity in the FROM-F
 
 Further options are available to customize the matching process as described in [Advanced use](advanced).
 
-Should you require any help, type `yente --help` to see options.
+Should you require any help, type 
+
+> `yente --help` 
+
+to display a list of options.
