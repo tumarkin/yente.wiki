@@ -8,8 +8,8 @@ Let's say that for each entity in the FROM-FILE you want to find all the possibl
 
 This will print the matches to your terminal and save the results in OUTPUT-FILE. Per UNIX standards, the -o OUTPUT-FILE may be omitted and terminal redirection can be used.
 
-In the default, yente will output the best match for each entity in the FROM-FILE. That matches will be scored between 0 and 1, with 1 be a perfect match.
+In the default, *yente* will output the best match for each entity in the FROM-FILE. That matches will be scored between 0 and 1, with 1 be a perfect match.
 
 Further options are available to customize the matching process as described in [Advanced use](advanced).
 
-Should you require any help, type yente --help to see options.
+Should you require any help, type `yente --help` to see options.
