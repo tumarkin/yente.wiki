@@ -1,3 +1,3 @@
-Examples
+Are there any planned improvements?
 
-Best practices Examples Basic usage: yente FROM-FILE TO-FILE -o OUTPUT-FILE 
+Performance Subgroup matching (allow for searching of names that belong to a shared group) Full unicode support
