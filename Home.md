@@ -7,7 +7,7 @@ To start working with *yente*, do the following:
 *yente* is customizable. To understand these options and how they may be integrated into your work flow: 
 
 * [Customize](Advanced-use) the match to meet the needs of your data.
-* [Best practices](Best-practices) describes methods to maximise accuracy and minimize effort.
+* [Workflow](Workflow) describes methods to maximise accuracy and minimize effort.
 * [Examples](Examples) provides sample *yente* customisations.
 
 If you have any questions, be sure to read: 
