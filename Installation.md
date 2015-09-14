@@ -2,7 +2,7 @@
 
 Precompiled executables (currently for Windows and Mac OS X) are available in the binaries subdirectory. Download the executable and copy it to your path. Type `echo $PATH` from a terminal on UNIX style platforms (including Mac) to see your path. On Windows, type `path` from a DOS prompt.
 
-Note: Windows installations require [Cygwin]<http://www.cygwin.com/>. While Cygwin needs to be installed, you may still run *yente* throush DOS.
+Note: Windows installations require [Cygwin](http://www.cygwin.com/). While Cygwin needs to be installed, you may still run *yente* throush DOS.
 
 # From source
 
