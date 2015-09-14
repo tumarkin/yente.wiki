@@ -42,4 +42,4 @@ One may request more than one result by adding `--number-of-results=I` or `-N I`
 
 > `yente FROM-FILE TO-FILE -o OUTPUT-FILE +RTS -N4`
 
-would run *yente* using four cores. Cores should be actual, not virtual cores. Given the current implementation, the  processing speed is not directly proportional to the number of cores.
+would run *yente* using four cores. Cores should be actual, not virtual. In *yente*'s current implementation,  processing speed does not scale in directly proportion to the number of cores.
