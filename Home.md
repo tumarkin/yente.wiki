@@ -4,13 +4,13 @@ To start working with *yente*, do the following:
 * [Prepare](Data-files) your comma-separated or tab-separated data files for matching.
 * [Match](Basic-use) your data files using basic features.
 
-*yente* is customizable. To understand these options and how they may be integrated into your work flow: 
+*yente* is customizable. To understand the customization options and how they may be integrated into your work flow: 
 
-* [Customize](Advanced-use) the match to meet the needs of your data.
-* [Workflow](Workflow) describes methods to maximise accuracy and minimize effort.
-* [Examples](Examples) provides sample *yente* customisations.
+* [Customize](Advanced-use) the matching process to meet the needs of your data.
+* [Workflow](Workflow) describes methods to maximize your effectiveness.
+* [Examples](Examples) provides sample *yente* customizations.
 
 If you have any questions, be sure to read: 
 
 * [Never asked questions](NAQs) provides information about questions in which you probably have little interest.
-* [Planned improvements](Planned-improvements) discusses some of my future objectives for *yente*.
+* [Planned improvements](Planned-improvements) discusses some of the future objectives for *yente*.
