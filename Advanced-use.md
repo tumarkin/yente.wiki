@@ -22,19 +22,19 @@ Matching can allow for misspellings. This approach analyzes all possible combina
 
 Word pairs similarities are computed using a two step procedure:
 
-1. *Raw similarity*: The raw penalty is based on the number of operations (additions, subtractions, deletions and transpositions) are necessary to transform one word to the other using a [Damerau-Levenshtein](https://en.wikipedia.org/wiki/Damerau–Levenshtein_distance) edit distance. The raw penalty is just the number of operations required to transform the words divided by the length of the two words. So, if there are two words, one with 8 letters and one with 10 letters, and 4 operations are necessary, the raw penalty is 0.4 (4/10). 
+1. *Match fraction*: The match fraction represents a raw similarity between words. It is based on the number of operations (additions, subtractions, deletions and transpositions) are necessary to transform one word to the other using a [Damerau-Levenshtein](https://en.wikipedia.org/wiki/Damerau–Levenshtein_distance) edit distance. For example, the two words are "Burton" and "Bruton" differ by one transposition (the "u" and "r"). Therefore, one operation is necessary to transform these six character words from one to the other. The match fraction is then (6-5)/6 = 1/6. It the two words have different lengths, the longer word length is used in this calculation. 
 
-2. *Scaled similarity*: The raw penalty value is raised to a polynomial power. Doing so allows the user to specify arbitrary levels of misspelling tolerance. The scaled penalty is defined as:
+2. *Scaled similarity*: The *match fraction* is raised to a polynomial power to determine a final *scaled similarity*. The scaled similarity is defined as:
 
-> *Scaled penalty* =  is defined as a raw penalty raised to an exponential. 
+> *Scaled similarity* =  *Match fraction*^*F*,
 
-Enable misspellings by adding the command `--misspelling-penalty=F` where `F` is a floating point parameter to a penalty function as described below.
+where *F* is a scaling factor. *F* should be a positive floating point number. As the *Match fraction* is a number between 0 and 1, the scaling factor *F* allows the user to specify arbitrary levels of misspelling tolerance. When *F* is high, misspellings are greatly penalized. When *F* is small, the algorithm is relatively tolerant of misspellings.  
 
+Enable misspellings by adding the command option `--misspelling-penalty=F`.
 
+### Results and Output
 
-Take, for example, the name Burton and its misspelled form Bruton.  
-
-### Output
+One may request more than one result by adding `--number-of-results=I` or `-N I` to the command. `I` is an integer  specifying the number of results to output. By default, *yente* does not include ties in the output. If this is not desirable add `--include-ties` or `-i` to the command. Finally, is is possible to filter out low quality matches by specifying a minimum match score with `--minimum-match-score=MIN`. Matches are ranked between 0 and 1, with 1 being the highest quality. So, to eliminate names whose best matches are less than 0.5, add `--minimum-match-score=0.5` to the command.
 
 ### Multicore support
 
