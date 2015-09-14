@@ -6,7 +6,7 @@
 2. A matcher that finds matches based on word rarity (cosine similarity with an inverse density function) and allows for misspellings. 
 3. An output control that provides a certain number of results and/or restricts results based on scores.
 
-Each of these may be customized as described below.
+Each of these may be customized as described below. ``yente --help` will provide a list of all possible options for reference.
 
 ### Preprocessing
 
