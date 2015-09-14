@@ -44,7 +44,7 @@ The misspelling penalty factor is described in [Advanced use](advanced-use). It 
 
 An approximate sound based algorithm (SoundEx preprocessing with a misspelling allowance)
 
-> `yente FROM-FILE TO-FILE -o OUTPUT-FILE --misspelling-penalty=2 --phonetic-algorithm=SoundEx --max-token-length=3`
+> `yente FROM-FILE TO-FILE -o OUTPUT-FILE --phonetic-algorithm=SoundEx --max-token-length=3 --misspelling-penalty=2`
 
 
 
