@@ -6,7 +6,7 @@ To start working with *yente*, do the following:
 
 *yente* is flexible. To understand the customization options and how they may be integrated into your work flow: 
 
-* [Customize](Advanced-use) the matching process to meet the needs of your data.
+* [Customize](Advanced-use) the matching process with phonetic algorithms, misspelling tolerance, and word length limits to meet the needs of your data.
 * [Workflow](Workflow) describes methods to maximize your effectiveness.
 * [Examples](Examples) provides sample *yente* customizations.
 
