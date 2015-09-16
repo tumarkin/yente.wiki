@@ -1,8 +1,8 @@
 # Never asked questions
 
-Why use Haskell?
+_Why use Haskell?_
 
-What's with the name?
+_What's with the name?_
 
-Where do those strange names in the examples come from?
+_Where do those strange names in the examples come from?_
 
