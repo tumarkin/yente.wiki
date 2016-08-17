@@ -12,4 +12,4 @@ Note: Windows installations require [Cygwin](http://www.cygwin.com/). While Cygw
 * Clone this repository.
 * Open a terminal shell and cd into the repository root directory. Then, execute the following commands:
     * `stack install`
-* Ensure the installed file is accessible from your path.
+* Add the install file directory to your path. Or, copy the installed file to a directory already in your path.
