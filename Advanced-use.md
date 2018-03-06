@@ -38,8 +38,4 @@ One may request more than one result by adding `--number-of-results=I` or `-N I`
 
 ### Multicore support
 
-*yente* supports multicore computers to enable faster processing time through the use of parallel processing. Multicore support should be enabled at the end of a command using `+RTS -NX`, where `X` specifies the number of cores you wish to use. For example:
-
-> `yente FROM-FILE TO-FILE -o OUTPUT-FILE +RTS -N4`
-
-would run *yente* using four cores. Cores should be actual, not virtual. In *yente*'s current implementation,  processing speed does not scale in directly proportion to the number of cores.
+*yente* runs on multicore computers to enable faster processing time through the use of parallel processing. *yente*'s processing speed will scale in rough proportion to the number of cores.
