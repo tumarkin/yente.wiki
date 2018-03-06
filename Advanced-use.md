@@ -18,6 +18,8 @@ One may also limit word lengths. To do so, add `--max-token-length=N` to the com
 
 ### Matching
 
+#### Misspellings
+
 Matching can allow for misspellings. This approach analyzes all possible combinations of the constituent words when comparing names. Each word pair is ranked based on similarity. The best word pairs between any two entities is used for matching. 
 
 Word pairs similarities are computed using a two step procedure:
@@ -31,6 +33,10 @@ Word pairs similarities are computed using a two step procedure:
 where *F* is a scaling factor. *F* should be a positive floating point number. As the *Match fraction* is a number between 0 and 1, the scaling factor *F* allows the user to specify arbitrary levels of misspelling tolerance. When *F* is high, misspellings are greatly penalized. When *F* is small, the algorithm is relatively tolerant of misspellings.  
 
 Enable misspellings by adding the command option `--misspelling-penalty=F`.
+
+#### Sub-group matching
+
+In some cases, it is desirable to search for matches only within a specific subgroup. This is enabled with `--subgroup-search`. When matching names only those within a subgroup will be considered. Subgroup identifiers much match exactly.  
 
 ### Results and Output
 
