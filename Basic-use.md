@@ -6,7 +6,7 @@ Let's say that for each entity in the FROM-FILE you want to find all the possibl
 
 > `yente FROM-FILE TO-FILE -o OUTPUT-FILE`. 
 
-This will print the matches to your terminal and save the results in OUTPUT-FILE. Per UNIX standards, the -o OUTPUT-FILE may be omitted and terminal redirection can be used.
+This will save the results in OUTPUT-FILE, with a progress bar indicating time remaining in seconds. 
 
 In the default, *yente* will output the best match for each entity in the FROM-FILE. That matches will be scored between 0 and 1, with 1 be a perfect match.
 
